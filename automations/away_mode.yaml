@@ -1,0 +1,27 @@
+# Office Heating Automation - Away Mode
+#
+# This automation file contains the absence detection and away mode logic.
+# See docs/OFFICE_HEATING_AUTOMATION_PLAN.md for complete specifications.
+# Sprint 5 Deliverable - Test Cases: TC-AWAY-001 to TC-AWAY-005
+#
+# Placeholder for Sprint 5 implementation
+# Detailed specifications: docs/OFFICE_HEATING_AUTOMATION_PLAN.md (lines 1000-1200)
+
+# TODO: Implement away mode in Sprint 5
+# - Absence detection logic
+# - Away mode activation
+# - Heating deactivation on absence
+# - Heating reactivation on presence
+# - Energy efficiency optimization
+
+aliases:
+  - name: "Office Heat - Away Mode"
+    description: "Automatic away mode and absence detection"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 5"
+    test_cases:
+      - TC-AWAY-001: Absence detection trigger
+      - TC-AWAY-002: Away mode activation
+      - TC-AWAY-003: Heating deactivation
+      - TC-AWAY-004: Presence recovery
+      - TC-AWAY-005: Energy mode optimization

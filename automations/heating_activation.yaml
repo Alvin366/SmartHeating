@@ -1,0 +1,27 @@
+# Office Heating Automation - Heating Activation
+#
+# This automation file contains the core heating activation logic.
+# See docs/OFFICE_HEATING_AUTOMATION_PLAN.md for complete specifications.
+# Sprint 1 Deliverable - Test Cases: TC-HEAT-001 to TC-HEAT-005
+#
+# Placeholder for Sprint 1 implementation
+# Detailed specifications: docs/OFFICE_HEATING_AUTOMATION_PLAN.md (lines 200-400)
+
+# TODO: Implement heating activation logic in Sprint 1
+# - Presence-based activation
+# - Temperature threshold checking
+# - Outdoor temperature comparison
+# - Initial heating intent state management
+# - Notifications and logging
+
+aliases:
+  - name: "Office Heat - Activation"
+    description: "Core heating activation based on presence and temperature conditions"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 1"
+    test_cases:
+      - TC-HEAT-001: Presence detection trigger
+      - TC-HEAT-002: Temperature threshold validation
+      - TC-HEAT-003: Outdoor temperature comparison
+      - TC-HEAT-004: Heating intent state management
+      - TC-HEAT-005: Activation feedback and logging

@@ -1,0 +1,53 @@
+name: Build Documentation
+
+on:
+  push:
+    branches: [ main, develop ]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/docs-build.yml'
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  build-docs:
+    runs-on: ubuntu-latest
+    name: Build and Deploy Documentation
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install mkdocs
+        run: |
+          pip install mkdocs mkdocs-material mkdocs-include-markdown-plugin
+
+      - name: Build documentation
+        run: |
+          echo "Building documentation..."
+          if [ -f "mkdocs.yml" ]; then
+            mkdocs build
+          else
+            echo "mkdocs.yml not found - will be created during Sprint 5"
+            echo "Documentation is available in docs/ directory"
+          fi
+
+      - name: Validate documentation
+        run: |
+          echo "Validating documentation..."
+          if [ -d "docs" ]; then
+            echo "Found $(find docs -name "*.md" | wc -l) documentation files"
+            find docs -name "*.md" -exec wc -l {} + | tail -1
+          fi
+
+      - name: Deploy to GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+        continue-on-error: true

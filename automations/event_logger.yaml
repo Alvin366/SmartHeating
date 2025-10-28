@@ -1,0 +1,27 @@
+# Office Heating Automation - Event Logger
+#
+# This automation file contains the event logging logic.
+# See docs/OFFICE_HEATING_INFLUXDB_EVENT_LOGGING.md for complete specifications.
+# Sprint 4 Deliverable - Test Cases: TC-LOG-001 to TC-LOG-005
+#
+# Placeholder for Sprint 4 implementation
+# Detailed specifications: docs/OFFICE_HEATING_INFLUXDB_EVENT_LOGGING.md (lines 200-500)
+
+# TODO: Implement event logging in Sprint 4
+# - Event capture and structuring
+# - InfluxDB measurement creation
+# - Data retention policy implementation
+# - Sensor data periodic logging
+# - Forecast data logging
+
+aliases:
+  - name: "Office Heat - Event Logger"
+    description: "Comprehensive event logging to InfluxDB"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 4"
+    test_cases:
+      - TC-LOG-001: Event capture and formatting
+      - TC-LOG-002: InfluxDB write operations
+      - TC-LOG-003: Sensor data logging
+      - TC-LOG-004: Forecast data logging
+      - TC-LOG-005: Data quality validation

@@ -1,0 +1,27 @@
+# Office Heating Automation - Door Management
+#
+# This automation file contains the door-aware heating logic.
+# See docs/OFFICE_HEATING_AUTOMATION_PLAN.md for complete specifications.
+# Sprint 2 Deliverable - Test Cases: TC-DOOR-001 to TC-DOOR-005
+#
+# Placeholder for Sprint 2 implementation
+# Detailed specifications: docs/OFFICE_HEATING_AUTOMATION_PLAN.md (lines 400-600)
+
+# TODO: Implement door management logic in Sprint 2
+# - Door sensor input handling
+# - Door-open vs door-closed strategy selection
+# - YETI heater activation for fast heating
+# - Underfloor heating adjustment
+# - State transitions and feedback
+
+aliases:
+  - name: "Office Heat - Door Management"
+    description: "Door-aware heating strategy selection"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 2"
+    test_cases:
+      - TC-DOOR-001: Door open detection
+      - TC-DOOR-002: Door closed detection
+      - TC-DOOR-003: YETI heater activation when door open
+      - TC-DOOR-004: Underfloor heating priority when door closed
+      - TC-DOOR-005: Door state transitions and heating adjustment

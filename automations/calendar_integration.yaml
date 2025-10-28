@@ -1,0 +1,27 @@
+# Office Heating Automation - Calendar Integration
+#
+# This automation file contains the Google Calendar integration logic.
+# See docs/OFFICE_HEATING_AUTOMATION_PLAN.md for complete specifications.
+# Sprint 3 Deliverable - Test Cases: TC-CAL-001 to TC-CAL-005
+#
+# Placeholder for Sprint 3 implementation
+# Detailed specifications: docs/OFFICE_HEATING_AUTOMATION_PLAN.md (lines 800-1000)
+
+# TODO: Implement calendar integration in Sprint 3
+# - Google Calendar event monitoring
+# - Work-from-home event detection
+# - Pre-heating activation 2 hours before event
+# - Heating deactivation after event ends
+# - Check-in menu for calendar entry creation
+
+aliases:
+  - name: "Office Heat - Calendar Integration"
+    description: "Google Calendar based pre-heating and WFH scheduling"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 3"
+    test_cases:
+      - TC-CAL-001: Calendar event detection
+      - TC-CAL-002: Work-from-home event identification
+      - TC-CAL-003: Pre-heating activation
+      - TC-CAL-004: Heating deactivation on event end
+      - TC-CAL-005: Check-in menu automation

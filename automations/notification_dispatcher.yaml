@@ -1,0 +1,27 @@
+# Office Heating Automation - Notification Dispatcher
+#
+# This automation file contains the smart notification logic.
+# See docs/OFFICE_HEATING_PLAN_ENHANCEMENTS.md for complete specifications.
+# Sprint 4 Deliverable - Test Cases: TC-NOTIF-001 to TC-NOTIF-005
+#
+# Placeholder for Sprint 4 implementation
+# Detailed specifications: docs/OFFICE_HEATING_PLAN_ENHANCEMENTS.md (lines 100-200)
+
+# TODO: Implement notifications in Sprint 4
+# - Close door notification when YETI activated with door open
+# - Open door notification for fast heating
+# - Notification service integration
+# - Smart notification timing
+# - User interaction tracking
+
+aliases:
+  - name: "Office Heat - Notification Dispatcher"
+    description: "Smart notifications for manual interventions"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 4"
+    test_cases:
+      - TC-NOTIF-001: Close door notification trigger
+      - TC-NOTIF-002: Open door notification trigger
+      - TC-NOTIF-003: Notification delivery
+      - TC-NOTIF-004: User response tracking
+      - TC-NOTIF-005: Notification history logging

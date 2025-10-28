@@ -1,0 +1,27 @@
+# Office Heating Automation - Temperature Control
+#
+# This automation file contains the PID-based temperature control logic.
+# See docs/OFFICE_HEATING_AUTOMATION_PLAN.md for complete specifications.
+# Sprint 2 Deliverable - Test Cases: TC-TEMP-001 to TC-TEMP-005
+#
+# Placeholder for Sprint 2 implementation
+# Detailed specifications: docs/OFFICE_HEATING_AUTOMATION_PLAN.md (lines 600-800)
+
+# TODO: Implement temperature control logic in Sprint 2
+# - PID controller implementation
+# - Thermostat setpoint management
+# - Heating intensity adjustment
+# - Temperature sensor reading and processing
+# - Control feedback and monitoring
+
+aliases:
+  - name: "Office Heat - Temperature Control"
+    description: "PID-based temperature control and thermostat management"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 2"
+    test_cases:
+      - TC-TEMP-001: Temperature sensor reading
+      - TC-TEMP-002: PID controller calculation
+      - TC-TEMP-003: Setpoint adjustment
+      - TC-TEMP-004: Heating intensity control
+      - TC-TEMP-005: Temperature overshoot prevention

@@ -1,0 +1,27 @@
+# Office Heating Automation - Weather Compensation
+#
+# This automation file contains the Met.no weather forecast integration.
+# See docs/OFFICE_HEATING_PLAN_ENHANCEMENTS.md for complete specifications.
+# Sprint 3 Deliverable - Test Cases: TC-WEATHER-001 to TC-WEATHER-005
+#
+# Placeholder for Sprint 3 implementation
+# Detailed specifications: docs/OFFICE_HEATING_PLAN_ENHANCEMENTS.md (lines 200-400)
+
+# TODO: Implement weather compensation in Sprint 3
+# - Met.no weather forecast retrieval
+# - Temperature trend analysis
+# - Precipitation detection
+# - Pre-heating based on forecast
+# - Heating adjustment based on outdoor conditions
+
+aliases:
+  - name: "Office Heat - Weather Compensation"
+    description: "Met.no weather forecast integration and heating adjustment"
+    status: "NOT_IMPLEMENTED"
+    sprint: "Sprint 3"
+    test_cases:
+      - TC-WEATHER-001: Weather forecast data retrieval
+      - TC-WEATHER-002: Temperature trend analysis
+      - TC-WEATHER-003: Precipitation detection
+      - TC-WEATHER-004: Forecast-based pre-heating
+      - TC-WEATHER-005: Outdoor condition adjustments
